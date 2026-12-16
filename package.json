@@ -1,0 +1,9 @@
+{
+  "name": "x77-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^12.3.0"
+  }
+}
